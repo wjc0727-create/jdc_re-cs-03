@@ -8,8 +8,7 @@ on:
   workflow_dispatch:
   #push:
   schedule:
-    - cron: "0 5/3 * * *"
-
+    - cron: "0 6 * * 0"
 env:
   REMOTE_REPOSITORY: kuncy7/openwrt-nss-edma
   REMOTE_BRANCH: c3po-tag-8021q
